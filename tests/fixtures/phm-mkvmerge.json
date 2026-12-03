@@ -1,0 +1,480 @@
+{
+  "attachments": [
+    {
+      "content_type": "image/jpeg",
+      "description": "",
+      "file_name": "cover.jpg",
+      "id": 1,
+      "properties": {
+        "uid": 16448291518510137771
+      },
+      "size": 327467
+    }
+  ],
+  "chapters": [
+    {
+      "num_entries": 24
+    }
+  ],
+  "container": {
+    "properties": {
+      "container_type": 17,
+      "date_local": "2026-07-27T10:15:55+02:00",
+      "date_utc": "2026-07-27T08:15:55Z",
+      "duration": 9391776000000,
+      "is_providing_timestamps": true,
+      "muxing_application": "libebml v1.4.5 + libmatroska v1.7.1",
+      "segment_uid": "e0a058fcfcdee5508c7f8b664863cc58",
+      "timestamp_scale": 1000000,
+      "title": "Project Hail Mary",
+      "writing_application": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit"
+    },
+    "recognized": true,
+    "supported": true,
+    "type": "Matroska"
+  },
+  "errors": [],
+  "file_name": "/data/downloads/Project.Hail.Mary.2026.CUSTOM.MULTi.VF2.2160p.UHD.BLURAY.REMUX.HDR10Plus.TrueHD.7.1.Atmos.HEVC-LaFistiniere.mkv",
+  "global_tags": [
+    {
+      "num_entries": 2
+    }
+  ],
+  "identification_format_version": 20,
+  "track_tags": [
+    {
+      "num_entries": 2,
+      "track_id": 0
+    },
+    {
+      "num_entries": 2,
+      "track_id": 1
+    },
+    {
+      "num_entries": 2,
+      "track_id": 2
+    },
+    {
+      "num_entries": 2,
+      "track_id": 3
+    },
+    {
+      "num_entries": 2,
+      "track_id": 5
+    },
+    {
+      "num_entries": 2,
+      "track_id": 6
+    },
+    {
+      "num_entries": 2,
+      "track_id": 7
+    },
+    {
+      "num_entries": 2,
+      "track_id": 8
+    },
+    {
+      "num_entries": 1,
+      "track_id": 9
+    },
+    {
+      "num_entries": 1,
+      "track_id": 10
+    },
+    {
+      "num_entries": 2,
+      "track_id": 11
+    },
+    {
+      "num_entries": 1,
+      "track_id": 12
+    }
+  ],
+  "tracks": [
+    {
+      "codec": "HEVC/H.265/MPEG-H",
+      "id": 0,
+      "properties": {
+        "codec_id": "V_MPEGH/ISO/HEVC",
+        "codec_private_data": "01222000000090000000000099f000fcfdfafa00000f03a00001002040010c01ffff222000000300900000030000030099350300004e3400075300e8a1000102a2420101222000000300900000030000030099a001e020021c4d8d35924f841470f1c0903b0e18361a0842f081210088401006e1a306c341085ca0a021044170b02a0ac28035407080e007d02b4180a8200b858150561401aa038407003e8158a10d35e9e860d7430341b1b8c0d0703a1b1b181a0e432130c8602418101f1f1c1e307426120e0c04304038108200940ff0869af21720482659024120984f09048381d0984e1209072190985c2c120c080f8f8e0f183a130907060218201c0841004a07f286894d082c838e52181702f2c80b80dc06b05f82e03503a06606b06306006a0640e00b20730660c80e405803900ab07707402a81c7ffc12434498e6182620c7290c0b81796405c06e03582fc1701a81d03303583183003503207005903983306407202c01c805583b83a01540e3ffe090a10e9af4f4306ba181a0d8dc6068381d0d8d8c0d072190986430120c080f8f8e0f183a130907060218201c0841004a07f843a6bc85c81209964090482613c24120e0742613848241c86426170b04830203e3e383c60e84c241c1808608070210401281fca1a929a1059071ca4302e05e5901701b80d60bf05c06a0740cc0d60c60c00d40c81c01640e60cc1901c80b007201560ee0e8055038fff82486a498e6182620c7290c0b81796405c06e03582fc1701a81d03303583183003503207005903983306407202c01c805583b83a01540e3ffe090a10e9af4f4306ba181a0d8dc6068381d0d8d8c0d072190986430120c080f8f8e0f183a130907060218201c0841004a07f86a498e6182620c7290c0b81796405c06e03582fc1701a81d03303583183003503207005903983306407202c01c805583b83a01540e3ffe091115c96a5de02d4244026d94000138d0001d4c03e028109c00002887fa00001443fd00000510ff400002887fa8b840208a2000100094401c172438d63b240",
+        "codec_private_length": 753,
+        "default_duration": 41708333,
+        "default_track": true,
+        "display_dimensions": "3840x2160",
+        "display_unit": 0,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "zxx",
+        "language_ietf": "zxx",
+        "minimum_timestamp": 0,
+        "num_index_entries": 12930,
+        "number": 1,
+        "packetizer": "mpegh_p2_video",
+        "pixel_dimensions": "3840x2160",
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "65369874",
+        "tag_duration": "02:36:31.758000000",
+        "tag_number_of_bytes": "76742255167",
+        "tag_number_of_frames": "225177",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "uid": 9271754733805854431
+      },
+      "type": "video"
+    },
+    {
+      "codec": "TrueHD Atmos",
+      "id": 1,
+      "properties": {
+        "audio_channels": 8,
+        "audio_sampling_frequency": 48000,
+        "codec_id": "A_TRUEHD",
+        "codec_private_length": 0,
+        "default_track": true,
+        "enabled_track": true,
+        "flag_original": true,
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en",
+        "minimum_timestamp": 0,
+        "num_index_entries": 0,
+        "number": 2,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "2781110",
+        "tag_duration": "02:36:31.758000000",
+        "tag_number_of_bytes": "3264939152",
+        "tag_number_of_frames": "11270109",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "TrueHD Atmos 7.1",
+        "uid": 10108394103087846222
+      },
+      "type": "audio"
+    },
+    {
+      "codec": "DTS-HD Master Audio",
+      "id": 2,
+      "properties": {
+        "audio_bits_per_sample": 24,
+        "audio_channels": 6,
+        "audio_sampling_frequency": 48000,
+        "codec_id": "A_DTS",
+        "codec_private_length": 0,
+        "default_duration": 10666667,
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-FR",
+        "minimum_timestamp": 0,
+        "num_index_entries": 0,
+        "number": 3,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "3522516",
+        "tag_duration": "02:36:31.766000000",
+        "tag_number_of_bytes": "4135331592",
+        "tag_number_of_frames": "880478",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "DTS-HD Master Audio 5.1",
+        "uid": 17774208559723228557
+      },
+      "type": "audio"
+    },
+    {
+      "codec": "AC-3",
+      "id": 3,
+      "properties": {
+        "audio_channels": 6,
+        "audio_sampling_frequency": 48000,
+        "codec_id": "A_AC3",
+        "codec_private_length": 0,
+        "default_duration": 32000000,
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-CA",
+        "minimum_timestamp": 0,
+        "num_index_entries": 0,
+        "number": 4,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "640000",
+        "tag_duration": "02:36:31.776000000",
+        "tag_number_of_bytes": "751342080",
+        "tag_number_of_frames": "293493",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "AC3 5.1",
+        "uid": 966210535604117610
+      },
+      "type": "audio"
+    },
+    {
+      "codec": "E-AC-3",
+      "id": 4,
+      "properties": {
+        "audio_channels": 6,
+        "audio_sampling_frequency": 48000,
+        "codec_id": "A_EAC3",
+        "codec_private_length": 0,
+        "default_duration": 32000000,
+        "default_track": false,
+        "enabled_track": true,
+        "flag_original": true,
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en-US",
+        "minimum_timestamp": 0,
+        "num_index_entries": 0,
+        "number": 5,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "768000",
+        "tag_duration": "02:36:31.776000000",
+        "tag_number_of_bytes": "901610496",
+        "tag_number_of_frames": "293493",
+        "track_name": "E-AC3 Atmos 5.1",
+        "uid": 1562711531545168439
+      },
+      "type": "audio"
+    },
+    {
+      "codec": "HDMV PGS",
+      "id": 5,
+      "properties": {
+        "codec_id": "S_HDMV/PGS",
+        "codec_private_length": 0,
+        "content_encoding_algorithms": "0",
+        "default_track": true,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-FR",
+        "num_index_entries": 3116,
+        "number": 6,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "23132",
+        "tag_duration": "02:30:11.461000000",
+        "tag_number_of_bytes": "26057642",
+        "tag_number_of_frames": "3116",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "FULL",
+        "uid": 1966523016282884083
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "HDMV PGS",
+      "id": 6,
+      "properties": {
+        "codec_id": "S_HDMV/PGS",
+        "codec_private_length": 0,
+        "content_encoding_algorithms": "0",
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": true,
+        "language": "fre",
+        "language_ietf": "fr-FR",
+        "num_index_entries": 88,
+        "number": 7,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "691",
+        "tag_duration": "02:28:31.236000000",
+        "tag_number_of_bytes": "770104",
+        "tag_number_of_frames": "88",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "FORCED",
+        "uid": 13951608206137465011
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "HDMV PGS",
+      "id": 7,
+      "properties": {
+        "codec_id": "S_HDMV/PGS",
+        "codec_private_length": 0,
+        "content_encoding_algorithms": "0",
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-CA",
+        "num_index_entries": 3446,
+        "number": 8,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "27118",
+        "tag_duration": "02:30:11.461000000",
+        "tag_number_of_bytes": "30547285",
+        "tag_number_of_frames": "3446",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "FULL",
+        "uid": 7504656979294837027
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "HDMV PGS",
+      "id": 8,
+      "properties": {
+        "codec_id": "S_HDMV/PGS",
+        "codec_private_length": 0,
+        "content_encoding_algorithms": "0",
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": true,
+        "language": "fre",
+        "language_ietf": "fr-CA",
+        "num_index_entries": 188,
+        "number": 9,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "1710",
+        "tag_duration": "02:29:12.652000000",
+        "tag_number_of_bytes": "1913775",
+        "tag_number_of_frames": "188",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "FORCED",
+        "uid": 1701672433654956246
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 9,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": false,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-FR",
+        "num_index_entries": 1601,
+        "number": 10,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "38",
+        "tag_duration": "02:35:23.773000000",
+        "tag_number_of_bytes": "44749",
+        "tag_number_of_frames": "1601",
+        "tag_source": "Streaming Amazon",
+        "text_subtitles": true,
+        "track_name": "FULL",
+        "uid": 9941987244891912903
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 10,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": false,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": false,
+        "language": "fre",
+        "language_ietf": "fr-CA",
+        "num_index_entries": 1664,
+        "number": 11,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "43",
+        "tag_duration": "02:35:23.690000000",
+        "tag_number_of_bytes": "50163",
+        "tag_number_of_frames": "1664",
+        "tag_source": "Streaming Amazon",
+        "text_subtitles": true,
+        "track_name": "FULL",
+        "uid": 2896297839741460872
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "HDMV PGS",
+      "id": 11,
+      "properties": {
+        "codec_id": "S_HDMV/PGS",
+        "codec_private_length": 0,
+        "content_encoding_algorithms": "0",
+        "default_track": false,
+        "enabled_track": true,
+        "flag_original": true,
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en-US",
+        "num_index_entries": 3370,
+        "number": 12,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "26995",
+        "tag_duration": "02:29:47.687000000",
+        "tag_number_of_bytes": "30328874",
+        "tag_number_of_frames": "3370",
+        "tag_publisher": "Alliance Entertainment",
+        "tag_source": "Blu-ray Ultra HD 2026 (US)",
+        "track_name": "FULL",
+        "uid": 13731394732435936601
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 12,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": false,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "flag_original": true,
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en-US",
+        "num_index_entries": 1768,
+        "number": 13,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v100.0 ('Do Hot Girls Like Chords') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-07-27 08:15:55",
+        "tag_bps": "42",
+        "tag_duration": "02:29:47.738000000",
+        "tag_number_of_bytes": "48181",
+        "tag_number_of_frames": "1768",
+        "tag_source": "Streaming iTunes",
+        "text_subtitles": true,
+        "track_name": "FULL",
+        "uid": 7694567874740019420
+      },
+      "type": "subtitles"
+    }
+  ],
+  "warnings": []
+}
