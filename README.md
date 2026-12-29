@@ -181,10 +181,10 @@ Pure logic, no I/O: which tracks, which options, which bitrate, the expected siz
 - **Audio**, for the VO and French: the best main track (no commentary, no audio description), ranked E-AC-3 Atmos
   (copied: free encoders can't write Atmos), then lossless (TrueHD, DTS-HD MA, FLAC, PCM: converted to E-AC-3 768 kb/s,
   7.1 downmixed to 5.1), then Dolby (AC-3, E-AC-3: copied), then the rest (converted).
-- **Subtitles**, for the VO and French: image subtitles (PGS) rather than text duplicates; the full track (not SDH
-  when there is another) and the forced one. Forced tracks are often not flagged: a track with fewer than a quarter of
-  the events of the fullest one is forced. Blu-rays of English films rarely have English forced subtitles; the plan
-  says so.
+- **Subtitles**, for the VO and French: main tracks only (commentaries, by flag or by name, are ignored, even when a
+  language has nothing else); image subtitles (PGS) rather than text duplicates; the full track (not SDH when there is
+  another) and the forced one. Forced tracks are often not flagged: a track with fewer than a quarter of the events of
+  the fullest one is forced. Blu-rays of English films rarely have English forced subtitles; the plan says so.
 - **HDR10**: `--master-display copy` is broken in NVEncC 9.43 (primaries come out as 0), so the mastering display is
   always written explicitly from the source's values.
 

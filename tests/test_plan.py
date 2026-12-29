@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pytest
 
+from mkvlight.cli import describe_plan
 from mkvlight.model import Complexity, CropResult, Hdr, Sample
 from mkvlight.plan import Options, make_plan, name_from_file, safe_name
 from tests.conftest import DV8, HDR10, audio, source, sub
@@ -127,6 +128,27 @@ def test_vfq_subtitles_dropped(cfg):
     plan = make_plan(source(audio(1), sub(1, "fr", "CA"), sub(2, "fr", "CA", 100, forced=True), sub(3, "fr", "FR"),
                             sub(4, "fr", "FR", 90, forced=True)), cfg)
     assert [s.track.index for s in plan.subtitles] == [3, 4]
+
+
+@pytest.mark.parametrize("commentary", [{"name": "[EN] : [PGS] [Commentary]"}, {"commentary": True}],
+                         ids=["name", "flag"])
+def test_commentary_subtitles_skipped_even_with_more_events(cfg, commentary):
+    plan = make_plan(source(audio(1), sub(1, events=5112, **commentary), sub(2, events=4368, name="[FULL]")), cfg)
+    assert [(s.track.index, s.role) for s in plan.subtitles] == [(2, "VO")]
+    assert any(line.startswith("dropped 1: subtitles 1 (") for line in describe_plan(plan))
+
+
+def test_commentary_subtitles_do_not_skew_forced_detection(cfg):
+    # 900 events: under a quarter of the commentary's, but not of the full track's
+    plan = make_plan(source(audio(1), sub(1, events=5000, commentary=True), sub(2, events=1000), sub(3, events=900)),
+                     cfg)
+    assert [(s.track.index, s.role) for s in plan.subtitles] == [(2, "VO")]
+
+
+def test_language_with_only_commentary_subtitles_gets_none(cfg):
+    plan = make_plan(source(audio(1), audio(2, "AC-3", "fr", "FR"), sub(1), sub(2, "fr", "FR", name="Commentaire"),
+                            sub(3, "fr", "FR", 40, forced=True, commentary=True)), cfg)
+    assert [(s.track.index, s.role) for s in plan.subtitles] == [(1, "VO")]
 
 
 # ---- video ------------------------------------------------------------------------------

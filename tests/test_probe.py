@@ -83,6 +83,15 @@ def test_mkvmerge_only_fields_fill_in():
     assert s.video.frames == round(60 * 23.976) and s.chapters == 0
 
 
+def test_subtitle_commentary_from_flag_or_name():
+    mi = {"media": {"track": [{"@type": "General"}, {"@type": "Video", "Width": "1920", "Height": "1080"}]}}
+    mk = {"tracks": [{"id": i, "type": "subtitles", "codec": "HDMV PGS", "properties": p} for i, p in enumerate([
+        {"flag_commentary": True}, {"track_name": "[EN] : [PGS] [Commentary]"}, {"track_name": "[EN] : [PGS] [FULL]"},
+        {"flag_commentary": False}])]}
+    got = [(t.commentary, t.main) for t in parse(Path("x.mkv"), mi, mk).subtitles]
+    assert got == [(True, False), (False, False), (False, True), (False, True)]
+
+
 def test_parse_dv_summary():
     assert parse_dv_summary("Summary:\n  Frames: 2000\n  Profile: 7 (MEL)\n  DM version: 1") == "MEL"
     assert parse_dv_summary("  Profile: 7 (FEL)") == "FEL"

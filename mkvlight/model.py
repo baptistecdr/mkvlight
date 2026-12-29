@@ -100,6 +100,7 @@ class SubtitleTrack:
     events: int | None = None
     forced_flag: bool = False
     sdh_flag: bool = False
+    commentary: bool = False
 
     @property
     def sdh(self) -> bool:
@@ -108,6 +109,11 @@ class SubtitleTrack:
     @property
     def quebec(self) -> bool:
         return self.region == "CA" or matches(QUEBEC, self.name)
+
+    @property
+    def main(self) -> bool:
+        """Not the subtitles of a commentary."""
+        return not (self.commentary or matches(COMMENTARY, self.name))
 
     def describe(self) -> str:
         lang = f"{self.language}-{self.region}" if self.region else self.language

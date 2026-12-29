@@ -30,9 +30,11 @@ def audio(index: int, fmt: str = "E-AC-3", lang: str = "en", region: str = "", c
 
 
 def sub(index: int, lang: str = "en", region: str = "", events: int | None = 3000, *, codec: str = "PGS",
-        name: str = "", forced: bool = False, sdh: bool = False, id: int | None = None) -> SubtitleTrack:
+        name: str = "", forced: bool = False, sdh: bool = False, commentary: bool = False,
+        id: int | None = None) -> SubtitleTrack:
     return SubtitleTrack(index=index, id=100 + index if id is None else id, codec=codec, language=lang,
-                         region=region, name=name, events=events, forced_flag=forced, sdh_flag=sdh)
+                         region=region, name=name, events=events, forced_flag=forced, sdh_flag=sdh,
+                         commentary=commentary)
 
 
 def source(*tracks, hdr: Hdr = DV8, width: int = 3840, height: int = 2160, minutes: float = 120,

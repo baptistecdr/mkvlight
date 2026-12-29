@@ -238,11 +238,12 @@ def make_plan(source: Source, cfg: Config, options: Options = Options()) -> Plan
         warnings.append("no VO or native audio found: keeping the best audio track")
     audio.sort(key=lambda a: a.track.index)
 
-    # Subtitles: full + forced, VO then native.
+    # Subtitles: full + forced, VO then native, main tracks only (no commentary: it can have more events than the film).
+    main_subtitles = [s for s in source.subtitles if s.main]
     subtitles: list[SubtitleChoice] = []
     for lang in languages:
-        pool = native_pool(list(source.subtitles), cfg, "subtitles", warnings) if lang == cfg.native else \
-            [s for s in source.subtitles if s.language == lang]
+        pool = native_pool(main_subtitles, cfg, "subtitles", warnings) if lang == cfg.native else \
+            [s for s in main_subtitles if s.language == lang]
         found = pick_subtitles(pool, "VO" if lang == vo else lang, cfg)
         if found and not any(s.role.endswith("forced") for s in found):
             notes.append(f"no forced {lang} subtitles on the disc")
