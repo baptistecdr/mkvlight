@@ -85,7 +85,8 @@ def parse(path: Path, mediainfo: dict, mkvmerge: dict) -> Source:
                 codec=SUBTITLE_CODECS.get(t.get("codec", ""), t.get("codec", "")),
                 language=language, region=region, name=p.get("track_name", "") or "",
                 events=number(info.get("ElementCount"), int) or p.get("num_index_entries"),
-                forced_flag=bool(p.get("forced_track")), sdh_flag=bool(p.get("flag_hearing_impaired"))))
+                forced_flag=bool(p.get("forced_track")), sdh_flag=bool(p.get("flag_hearing_impaired")),
+                commentary=bool(p.get("flag_commentary"))))
     chapters = sum(c.get("num_entries", 0) for c in mkvmerge.get("chapters") or [])
     title = general.get("Title") or general.get("Movie") or \
         mkvmerge.get("container", {}).get("properties", {}).get("title", "")
